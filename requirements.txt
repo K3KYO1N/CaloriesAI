@@ -1,0 +1,35 @@
+# Core
+torch>=2.2
+torchvision>=0.17
+torchaudio>=2.2
+numpy>=1.26
+pandas>=2.2
+scikit-learn>=1.5
+opencv-python>=4.10
+Pillow>=10.4
+
+# API & UI
+fastapi>=0.115
+uvicorn>=0.30
+python-multipart>=0.0.9
+orjson>=3.10
+streamlit>=1.38
+
+# Detection
+ultralytics>=8.3
+
+# LangChain + HF
+langchain>=0.2
+langchain-community>=0.2
+transformers>=4.44
+accelerate>=0.33
+peft>=0.12
+trl>=0.9
+bitsandbytes>=0.43 ; platform_system != "Windows"  # only installs on Linux; we’ll show Windows alt
+
+# JSON schema / validation
+pydantic>=2.9
+
+# Utils
+tqdm>=4.66
+pyyaml>=6.0
